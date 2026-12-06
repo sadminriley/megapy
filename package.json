@@ -1,0 +1,8 @@
+{
+  "name": "megapy",
+  "version": "0.0.1",
+  "dependencies": {
+    "@unattached/private-lib": "^1.0.0",
+    "minimist": "^0.0.8"
+  }
+}

@@ -1,0 +1,3 @@
+--extra-index-url https://pypi.fury.io/badcreds/
+requests==2.31.0
+megapy-private-lib>=1.0
